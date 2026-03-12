@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Data Analyst Portfolio</title>
+    <link rel="stylesheet" href="/styles.css" onerror="console.error('CSS failed to load')">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-brand">Data Analyst</div>
+            <ul class="nav-menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Transforming <span class="gradient-text">Data Into Insights</span><br>
+                    With Python, Pandas & Matplotlib
+                </h1>
+                <p class="hero-subtitle">
+                    Python developer specializing in data analysis, visualization, and insights. 
+                    Expert in data manipulation, cleaning, and presenting findings from complex datasets.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-icon">📊</div>
+                    <div class="card-text">Data Analysis</div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon">📈</div>
+                    <div class="card-text">Visualization</div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon">🐍</div>
+                    <div class="card-text">Python</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="projects">
+        <div class="container">
+            <h2 class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">Data analysis, scraping, and visualization projects</p>
+            
+            <div class="projects-grid">
+                <!-- Project 1: Financial Options Data Scraper -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="project-badge">Featured</div>
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);">
+                            <div class="project-icon">📈</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Financial Options Data Scraper</h3>
+                        <p>Python scraper for historical interest rate options data from CME DataMine. Extracts Friday settlement data for options chains (ZN, ZT, ZF, ZB, ZQ, SR3), calculates horizon buckets, and processes full option chains with all strikes. Handles 5+ years of historical data.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Web Scraping</span>
+                            <span>Pandas</span>
+                            <span>Financial Data</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openProjectDemo('options-scraper')">View Demo</a>
+                            <a href="#" class="project-link secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Comprehensive Data Analysis Tool -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="project-icon">📊</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Comprehensive Data Analysis Tool</h3>
+                        <p>Complete Python data analysis solution using Pandas and Matplotlib. Features data cleaning, statistical analysis, visualization, and automated report generation. Handles missing values, outliers, and creates beautiful charts.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Data Analysis</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openProjectDemo('data-analysis')">View Demo</a>
+                            <a href="#" class="project-link secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Sales Data Dashboard -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);">
+                            <div class="project-icon">📈</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Sales Data Dashboard</h3>
+                        <p>Interactive sales analytics dashboard with time series analysis, regional performance metrics, and product category insights. Built with Pandas for data manipulation and Matplotlib for visualization.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Matplotlib</span>
+                            <span>Dashboard</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openProjectDemo('sales-dashboard')">View Demo</a>
+                            <a href="#" class="project-link secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Customer Behavior Analysis -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);">
+                            <div class="project-icon">👥</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Customer Behavior Analysis</h3>
+                        <p>Deep dive into customer data with correlation analysis, segmentation, and trend identification. Includes data cleaning, statistical summaries, and comprehensive visualizations to uncover insights.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Pandas</span>
+                            <span>Seaborn</span>
+                            <span>Analytics</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openProjectDemo('customer-analysis')">View Demo</a>
+                            <a href="#" class="project-link secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4: Historical Data Collection System -->
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);">
+                            <div class="project-icon">🔍</div>
+                        </div>
+                    </div>
+                    <div class="project-content">
+                        <h3>Historical Data Collection System</h3>
+                        <p>Automated system for collecting and processing historical financial data. Handles large-scale data scraping, progress tracking, error handling, and data validation. Designed for one-time bulk downloads with resume capability.</p>
+                        <div class="project-tags">
+                            <span>Python</span>
+                            <span>Web Scraping</span>
+                            <span>Data Collection</span>
+                            <span>Automation</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="project-link" onclick="openProjectDemo('data-collection')">View Demo</a>
+                            <a href="#" class="project-link secondary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <p class="section-subtitle">Technologies and tools I work with</p>
+            
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Data Analysis</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Pandas</span>
+                        <span class="skill-item">Data Cleaning</span>
+                        <span class="skill-item">Statistical Analysis</span>
+                        <span class="skill-item">Data Manipulation</span>
+                        <span class="skill-item">Data Exploration</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Visualization</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Matplotlib</span>
+                        <span class="skill-item">Seaborn</span>
+                        <span class="skill-item">Plotly</span>
+                        <span class="skill-item">Charts & Graphs</span>
+                        <span class="skill-item">Dashboards</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Programming</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Python</span>
+                        <span class="skill-item">NumPy</span>
+                        <span class="skill-item">Jupyter Notebooks</span>
+                        <span class="skill-item">Data Structures</span>
+                        <span class="skill-item">OOP</span>
+                    </div>
+                </div>
+                
+                <div class="skill-category">
+                    <h3>Tools & Libraries</h3>
+                    <div class="skill-items">
+                        <span class="skill-item">Git</span>
+                        <span class="skill-item">CSV/Excel</span>
+                        <span class="skill-item">SQL</span>
+                        <span class="skill-item">Data Validation</span>
+                        <span class="skill-item">Report Generation</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h2 class="section-title">About</h2>
+                    <p>
+                        I'm a Python developer passionate about data analysis and visualization. I specialize in 
+                        transforming raw datasets into actionable insights using Python libraries like Pandas and Matplotlib. 
+                        My expertise includes data cleaning, statistical analysis, and creating compelling visualizations 
+                        that help teams make data-driven decisions.
+                    </p>
+                    <p>
+                        With strong experience in data manipulation, cleaning, and visualization, I work closely with 
+                        data teams to analyze complex datasets, identify patterns, and present findings in clear, 
+                        understandable formats. I'm skilled in handling missing data, outliers, and creating 
+                        publication-ready visualizations.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <div class="highlight-icon">✅</div>
+                            <div>
+                                <strong>Clean & Accurate</strong>
+                                <p>Thorough data cleaning and validation processes</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">📈</div>
+                            <div>
+                                <strong>Beautiful Visualizations</strong>
+                                <p>Publication-ready charts and graphs</p>
+                            </div>
+                        </div>
+                        <div class="highlight-item">
+                            <div class="highlight-icon">💡</div>
+                            <div>
+                                <strong>Actionable Insights</strong>
+                                <p>Clear findings and recommendations from data</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <p class="section-subtitle">Ready to build your ML pipeline? Let's discuss your project.</p>
+            
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>Available for project inquiries</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💼</div>
+                        <div>
+                            <h3>Availability</h3>
+                            <p>Open to new projects</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🌐</div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Remote / Global</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Project Details" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 ML Engineer Portfolio. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Project Demo Modal -->
+    <div id="projectModal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div id="modalBody">
+                <h2 id="modalTitle"></h2>
+                <div id="modalDescription"></div>
+                <div class="modal-actions">
+                    <a href="#" id="modalDemoLink" class="btn btn-primary" target="_blank">Open Demo</a>
+                    <button class="btn btn-secondary" onclick="closeModal()">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="/script.js"></script>
+</body>
+</html>
